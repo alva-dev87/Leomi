@@ -1,2 +1,2 @@
 # Leomi
-App-Idee für alltägliche Gesundheitsfunktionen, derzeit in der Planungs- und frühen Entwicklungsphase.
+App idea for everyday health features, currently in the planning and early development stage
